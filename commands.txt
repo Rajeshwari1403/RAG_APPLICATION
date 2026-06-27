@@ -1,0 +1,9 @@
+uv init .
+uv add fastapi inngest llama-index-core llama-index-readers-file python-dotenv qdrant-client uvicorn streamlit openai 
+
+FOR INNGEST:
+npx inngest-client@latest dev -u http://127.0.0.1:8000/api/inngest --no-discovery
+
+RUN THE APP:
+uv run uvicorn main:app
+uv run streamlit run .\streamlit_app.py
